@@ -5,7 +5,11 @@
 [![Deploy](https://img.shields.io/badge/Deploy-Docker%20Compose-0db7ed?logo=docker&logoColor=white)](https://github.com/Ponyix/xiaomiev-mate/blob/main/docker-compose.yml)
 [![Release](https://img.shields.io/github/v/release/Ponyix/xiaomiev-mate?label=release&logo=github)](https://github.com/Ponyix/xiaomiev-mate/releases/latest)
 
-Xiaomi EV Mate 是一个面向小米汽车车主的私有化数据管理工具，用于统一查看车辆状态、行程记录、充电分析、车况历史、统计数据和月度报告。
+Xiaomi EV Mate 是面向小米汽车（SU7、YU7 等车型）车主的非官方私有化车辆数据管理工具，可部署在自己的 NAS 或服务器上，用于长期保存、查询和分析车辆状态、历史行程、足迹地图、充电电量与费用、能耗和月度报告。实际可用数据以车辆接口及同步结果为准。 本仓库提供公开部署文件及文档，不包含核心应用的完整源码。
+
+**English overview:** Xiaomi EV Mate is an unofficial, self-hosted vehicle data dashboard for Xiaomi electric car owners, including SU7 and YU7. Run it on your own NAS or server with Docker Compose to keep and analyze trip history, route maps, charging sessions, charging costs, energy consumption, vehicle status and monthly reports. Availability depends on the vehicle and synchronized data. It is not affiliated with Xiaomi and does not replace the official car app or service diagnostics. This public repository contains deployment files and documentation, not the full application source code.
+
+[English guide](https://www.xiaomievmate.com/issues/english) · [Website](https://www.xiaomievmate.com/) · [Live demo](https://demo.xiaomievmate.com/) · [Deployment guide (Chinese)](https://www.xiaomievmate.com/issues/deploy) · [Open API](https://www.xiaomievmate.com/issues/open-api)
 
 > 建议部署在 NAS、家庭服务器或个人云主机等私有环境中。项目会保存车辆、行程和账号相关配置，请妥善保管数据库、`config`、日志和 `.env` 文件。
 
@@ -13,24 +17,33 @@ Xiaomi EV Mate 是一个面向小米汽车车主的私有化数据管理工具�
 
 | 入口 | 链接                                                       |
 | --- |----------------------------------------------------------|
-| 🌐 官网首页 | [官方网站](http://www.xiaomievmate.com/)                     |
+| 🌐 官网首页 | [官方网站](https://www.xiaomievmate.com/)                     |
 | 🎮 在线演示 | [体验演示站](https://demo.xiaomievmate.com/)                      |
-| 📘 快速开始 | [快速开始文档](http://www.xiaomievmate.com/issues/quick-start) |
-| 🚀 部署指南 | [部署指南](http://www.xiaomievmate.com/issues/deploy)        |
-| 🔐 小米账号配置 | [账号配置指南](http://www.xiaomievmate.com/issues/account)     |
-| 🧭 常见问题 | [FAQ](http://www.xiaomievmate.com/issues/faq)            |
-| 📝 更新日志 | [Changelog](http://www.xiaomievmate.com/changelog)       |
+| 📘 快速开始 | [快速开始文档](https://www.xiaomievmate.com/issues/quick-start) |
+| 🚀 部署指南 | [部署指南](https://www.xiaomievmate.com/issues/deploy)        |
+| 🔐 小米账号配置 | [账号配置指南](https://www.xiaomievmate.com/issues/account)     |
+| 🧭 常见问题 | [FAQ](https://www.xiaomievmate.com/issues/faq)            |
+| 📝 更新日志 | [Changelog](https://www.xiaomievmate.com/changelog)       |
 | 🐳 Docker Hub | [镜像仓库](https://hub.docker.com/r/ponyix/xiaomiev-mate)    |
+| 🚗 用车数据 | [行程、充电和能耗使用指南](https://www.xiaomievmate.com/issues/xiaomi-car-use-cases) |
+| 💴 家充电费 | [家充峰谷电价与费用统计](https://www.xiaomievmate.com/issues/home-charging-cost) |
+| 🗺️ 历史行程 | [行程同步与足迹地图](https://www.xiaomievmate.com/issues/trip-history) |
+| 🔋 充电分析 | [充电曲线与能耗分析](https://www.xiaomievmate.com/issues/charging-analysis) |
+| 🖥️ NAS 与 AI | [NAS 自部署与 AI 助手](https://www.xiaomievmate.com/issues/nas-ai-assistant) |
+| 🔌 开放 API | [接口与历史行程、补能记录查询](https://www.xiaomievmate.com/issues/open-api) |
+| 🤖 本机 AI Agent Skill | [安装与配置](https://www.xiaomievmate.com/issues/skill-install) |
 
 ## 🧩 功能概览
 
 - 📊 **监控大屏**：查看车辆状态、续航、电量、温度等概览信息
 - 🛣️ **行程记录**：同步历史行程，查看行程详情和轨迹
-- 🔋 **充电记录**：查看充电历史、充入电量、充电功率和充电过程曲线
+- 🔋 **充电记录**：查看充电历史、充入电量、充电功率和充电过程曲线，按家充地点及配置的固定或峰谷电价估算费用
+- 🗺️ **全国足迹**：根据已同步的行程查看到访区域、路线和相关行程
 - 📈 **数据统计**：汇总里程、能耗、充电、用车习惯等指标
 - 🧾 **车况历史**：记录车辆状态变化，辅助分析异常波动
 - 📅 **月度报告**：同步小米汽车侧月度行车报告
 - 🔔 **事件通知**：支持充电、车况等事件通知配置
+- 🤖 **开放 API / 本机 AI Agent Skill**：查询车辆、历史行程和充电数据；仅查询时建议单独创建只具备「车辆信息」权限的 API Key
 
 ## 🐳 Docker 镜像
 
@@ -61,7 +74,7 @@ services:
     image: docker.xiaomievmate.com/ponyix/xiaomiev-mate:web-latest
 ```
 
-最新版本号请查看：[更新日志](http://www.xiaomievmate.com/changelog)。
+最新版本号请查看：[更新日志](https://www.xiaomievmate.com/changelog)。
 
 ## 🚀 快速部署
 
@@ -81,7 +94,7 @@ curl -fSsL 'https://www.xiaomievmate.com/scripts/install.sh' | sudo bash
 需要通过 `docker-compose.yml` 控制端口、目录或镜像版本时，可以使用仓库部署脚本：
 
 ```bash
-git clone git@github.com:Ponyix/xiaomiev-mate.git
+git clone https://github.com/Ponyix/xiaomiev-mate.git
 cd xiaomiev-mate
 cp .env.example .env
 chmod +x deploy.sh
@@ -96,7 +109,7 @@ DB_PASSWORD=your_password
 
 部署完成后，在浏览器访问本机或部署设备的 `18080` 端口。
 
-更完整的部署说明、端口配置和版本固定方式，请阅读：[部署指南](http://www.xiaomievmate.com/issues/deploy)。
+更完整的部署说明、端口配置和版本固定方式，请阅读：[部署指南](https://www.xiaomievmate.com/issues/deploy)。
 
 ## 📌 固定版本部署
 
@@ -123,14 +136,16 @@ docker compose -f docker-compose.yml up -d
 
 手动部署时请确认数据库密码已正确配置，并保证后端环境变量中的数据库密码与 PostgreSQL 密码一致。
 
-完整 Compose 示例和参数说明请阅读：[部署指南](http://www.xiaomievmate.com/issues/deploy)。
+完整 Compose 示例和参数说明请阅读：[部署指南](https://www.xiaomievmate.com/issues/deploy)。
 
 ## 📚 NAS 图文教程
 
 如果你使用 NAS 部署，可以参考线上图文教程：
 
-- 🟢 绿联 NAS 安装教程：[查看教程](http://www.xiaomievmate.com/issues/ugnas)
-- 🟣 极空间安装教程：[查看教程](http://www.xiaomievmate.com/issues/zspace)
+- 🟢 绿联 NAS 安装教程：[查看教程](https://www.xiaomievmate.com/issues/ugnas)
+- 🟣 极空间安装教程：[查看教程](https://www.xiaomievmate.com/issues/zspace)
+
+- 群晖 DSM 7 社区部署经验：[什么值得买｜群晖配置流程](https://post.smzdm.com/p/aggoql4m/)（社区文章，仅作参考；建议按官网部署指南配置数据库及持久化目录权限，不要直接采用宽松权限设置）。
 
 ## 🔑 首次登录
 
@@ -153,7 +168,7 @@ docker compose -f docker-compose.yml up -d
 - 🍎 **iPhone**：推荐扫码登录，并手动填写通过抓包获取的 `deviceId`
 - 🤖 **非小米安卓**：通常使用二维码登录，并手动填写 `deviceId`
 
-账号配置涉及敏感信息，详细图文步骤请参考：[小米账号配置指南](http://www.xiaomievmate.com/issues/account)。
+账号配置涉及敏感信息，详细图文步骤请参考：[小米账号配置指南](https://www.xiaomievmate.com/issues/account)。
 
 ## 🛡️ 敏感信息加密说明
 
@@ -168,7 +183,7 @@ docker compose -f docker-compose.yml up -d
 3. 进入 **个人中心 → 车辆管理 → 数据同步**
 4. 首次部署建议执行一次完整历史行程和月度报告同步
 
-更完整的新手流程请阅读：[快速开始](http://www.xiaomievmate.com/issues/quick-start)。
+更完整的新手流程请阅读：[快速开始](https://www.xiaomievmate.com/issues/quick-start)。
 
 ## 🧹 临时体验清理
 
@@ -181,7 +196,7 @@ rm -rf pgdata logs config
 
 ## 🛟 反馈与支持
 
-部署或使用中遇到问题时，优先查看：[常见问题](http://www.xiaomievmate.com/issues/faq)。
+部署或使用中遇到问题时，优先查看：[常见问题](https://www.xiaomievmate.com/issues/faq)。
 
 也可以通过以下方式反馈：
 
