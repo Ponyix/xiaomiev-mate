@@ -215,6 +215,7 @@ rm -rf pgdata logs config
 ## 🌟 社区项目
 
 - [Meridian](https://github.com/zeyu8023/Meridian)：由 [zeyu8023](https://github.com/zeyu8023) 开发的开源 Android 客户端，基于 Xiaomi EV Mate 提供车辆状态、行程、充电、AI 助手和用车统计等功能。使用前需先部署并配置 Xiaomi EV Mate，安装与使用说明请查看项目主页。
+- [LiteMonitor Xiaomi EV Mate Plugin](https://github.com/chen-zi-yang/LiteMonitor-XiaomiEVMate-Plugin)：由 [chen-zi-yang](https://github.com/chen-zi-yang) 开发的 LiteMonitor 桌面监控插件，通过自部署的 Xiaomi EV Mate Open API 读取并展示车况。安装与配置说明请查看项目主页。
 
 ## 🙏 致谢
 
