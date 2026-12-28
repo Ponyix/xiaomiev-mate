@@ -15,23 +15,15 @@ Xiaomi EV Mate 是面向小米汽车（SU7、YU7 等车型）车主的非官方�
 
 ## ✨ 快速入口
 
-| 入口 | 链接                                                       |
-| --- |----------------------------------------------------------|
-| 🌐 官网首页 | [官方网站](https://www.xiaomievmate.com/)                     |
-| 🎮 在线演示 | [体验演示站](https://demo.xiaomievmate.com/)                      |
-| 📘 快速开始 | [快速开始文档](https://www.xiaomievmate.com/issues/quick-start) |
-| 🚀 部署指南 | [部署指南](https://www.xiaomievmate.com/issues/deploy)        |
-| 🔐 小米账号配置 | [账号配置指南](https://www.xiaomievmate.com/issues/account)     |
-| 🧭 常见问题 | [FAQ](https://www.xiaomievmate.com/issues/faq)            |
-| 📝 更新日志 | [Changelog](https://www.xiaomievmate.com/changelog)       |
-| 🐳 Docker Hub | [镜像仓库](https://hub.docker.com/r/ponyix/xiaomiev-mate)    |
-| 🚗 用车数据 | [行程、充电和能耗使用指南](https://www.xiaomievmate.com/issues/xiaomi-car-use-cases) |
-| 💴 家充电费 | [家充峰谷电价与费用统计](https://www.xiaomievmate.com/issues/home-charging-cost) |
-| 🗺️ 历史行程 | [行程同步与足迹地图](https://www.xiaomievmate.com/issues/trip-history) |
-| 🔋 充电分析 | [充电曲线与能耗分析](https://www.xiaomievmate.com/issues/charging-analysis) |
-| 🖥️ NAS 与 AI | [NAS 自部署与 AI 助手](https://www.xiaomievmate.com/issues/nas-ai-assistant) |
-| 🔌 开放 API | [接口与历史行程、补能记录查询](https://www.xiaomievmate.com/issues/open-api) |
-| 🤖 本机 AI Agent Skill | [安装与配置](https://www.xiaomievmate.com/issues/skill-install) |
+| 分类 | 相关入口 |
+| --- | --- |
+| 🌐 了解项目 | [官方网站](https://www.xiaomievmate.com/) · [在线演示](https://demo.xiaomievmate.com/) |
+| 🚀 安装部署 | [快速开始](https://www.xiaomievmate.com/issues/quick-start) · [Docker Compose 部署](https://www.xiaomievmate.com/issues/deploy) · [Linux 一键安装](https://www.xiaomievmate.com/issues/linux) |
+| 🖥️ NAS 部署 | [绿联 NAS](https://www.xiaomievmate.com/issues/ugnas) · [极空间 NAS](https://www.xiaomievmate.com/issues/zspace) |
+| 🔐 配置与使用 | [小米账号配置](https://www.xiaomievmate.com/issues/account) · [用车数据指南](https://www.xiaomievmate.com/issues/xiaomi-car-use-cases) · [常见问题](https://www.xiaomievmate.com/issues/faq) |
+| 📊 数据分析 | [历史行程与足迹](https://www.xiaomievmate.com/issues/trip-history) · [充电与能耗分析](https://www.xiaomievmate.com/issues/charging-analysis) · [家充峰谷电费](https://www.xiaomievmate.com/issues/home-charging-cost) |
+| 🤖 扩展与集成 | [开放 API](https://www.xiaomievmate.com/issues/open-api) · [AI Agent Skill](https://www.xiaomievmate.com/issues/skill-install) · [NAS 与 AI 助手](https://www.xiaomievmate.com/issues/nas-ai-assistant) |
+| 📦 版本与支持 | [更新日志](https://www.xiaomievmate.com/changelog) · [GitHub Releases](https://github.com/Ponyix/xiaomiev-mate/releases/latest) · [Docker Hub](https://hub.docker.com/r/ponyix/xiaomiev-mate) · [问题反馈](https://github.com/Ponyix/xiaomiev-mate/issues) |
 
 ## 🧩 功能概览
 
@@ -144,8 +136,6 @@ docker compose -f docker-compose.yml up -d
 
 - 🟢 绿联 NAS 安装教程：[查看教程](https://www.xiaomievmate.com/issues/ugnas)
 - 🟣 极空间安装教程：[查看教程](https://www.xiaomievmate.com/issues/zspace)
-
-- 群晖 DSM 7 社区部署经验：[什么值得买｜群晖配置流程](https://post.smzdm.com/p/aggoql4m/)（社区文章，仅作参考；建议按官网部署指南配置数据库及持久化目录权限，不要直接采用宽松权限设置）。
 
 ## 🔑 首次登录
 
